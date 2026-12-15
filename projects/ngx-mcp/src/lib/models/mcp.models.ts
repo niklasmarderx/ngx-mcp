@@ -57,7 +57,6 @@ export type McpContent =
 export interface McpServerInfo {
   name: string;
   version: string;
-  protocolVersion: string;
 }
 
 export interface McpClientConfig {

@@ -28,13 +28,8 @@ export class McpClientService implements OnDestroy {
   private readonly destroy$ = new Subject<void>();
 
   get serverInfo(): McpServerInfo | null {
-    return this.client?.getServerVersion()
-      ? {
-          name: this.client.getServerVersion()!.name,
-          version: this.client.getServerVersion()!.version,
-          protocolVersion: this.client.getServerVersion()!.protocolVersion ?? '',
-        }
-      : null;
+    const v = this.client?.getServerVersion();
+    return v ? { name: v.name, version: v.version } : null;
   }
 
   connect(): Observable<void> {
@@ -120,7 +115,7 @@ export class McpClientService implements OnDestroy {
 
     this.client = new Client(
       { name: 'ngx-mcp', version: '0.1.0' },
-      { capabilities: { tools: {}, resources: {}, prompts: {} } },
+      { capabilities: {} },
     );
 
     await this.client.connect(transport);

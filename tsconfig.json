@@ -21,7 +21,7 @@
     "useDefineForClassFields": false,
     "lib": ["ES2022", "dom"],
     "paths": {
-      "ngx-mcp": ["dist/ngx-mcp"]
+      "ngx-mcp": ["projects/ngx-mcp/dist"]
     }
   },
   "angularCompilerOptions": {

@@ -1,5 +1,5 @@
 import { InjectionToken } from '@angular/core';
-import { McpClientConfig } from '../models/mcp.models';
+import { McpClientConfig } from './models/mcp.models';
 
 export const MCP_CLIENT_CONFIG = new InjectionToken<McpClientConfig>('MCP_CLIENT_CONFIG');
 
