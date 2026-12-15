@@ -1,7 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { AsyncPipe, JsonPipe } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { McpClientService, McpTool } from 'ngx-mcp';
+import { McpClientService, McpTool } from '@niklasmarder/ngx-mcp';
 
 @Component({
   selector: 'app-root',
