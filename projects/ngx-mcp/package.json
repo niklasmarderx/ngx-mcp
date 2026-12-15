@@ -1,0 +1,16 @@
+{
+  "name": "ngx-mcp",
+  "version": "0.1.0",
+  "description": "Angular MCP client — connect Angular apps to Model Context Protocol servers",
+  "keywords": ["angular", "mcp", "model-context-protocol", "ai", "llm"],
+  "peerDependencies": {
+    "@angular/common": ">=17.0.0",
+    "@angular/core": ">=17.0.0",
+    "@modelcontextprotocol/sdk": ">=1.0.0",
+    "rxjs": ">=7.0.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false
+}
