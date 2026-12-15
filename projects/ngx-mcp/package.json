@@ -1,5 +1,5 @@
 {
-  "name": "@niklasmarder/ngx-mcp",
+  "name": "@niklascoding/ngx-mcp",
   "version": "0.1.0",
   "description": "Angular MCP client — connect Angular apps to Model Context Protocol servers",
   "keywords": ["angular", "mcp", "model-context-protocol", "ai", "llm"],
