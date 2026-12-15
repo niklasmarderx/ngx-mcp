@@ -1,6 +1,6 @@
 {
   "name": "@niklascoding/ngx-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Angular MCP client — connect Angular apps to Model Context Protocol servers",
   "keywords": ["angular", "mcp", "model-context-protocol", "ai", "llm"],
   "peerDependencies": {
@@ -12,5 +12,11 @@
   "dependencies": {
     "tslib": "^2.3.0"
   },
-  "sideEffects": false
+  "sideEffects": false,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/niklasmarderx/ngx-mcp.git"
+  },
+  "homepage": "https://github.com/niklasmarderx/ngx-mcp#readme"
 }
