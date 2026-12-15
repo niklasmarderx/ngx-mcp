@@ -22,7 +22,7 @@ jobs:
       - name: Build library
         run: npm run build
 
-      - name: Publish ngx-mcp
-        run: npm publish dist/ngx-mcp --access public
+      - name: Publish @niklascoding/ngx-mcp
+        run: npm publish projects/ngx-mcp/dist --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
