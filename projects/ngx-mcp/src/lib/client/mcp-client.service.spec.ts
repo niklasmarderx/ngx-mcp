@@ -33,3 +33,19 @@ describe('McpClientService', () => {
     expect(service.serverInfo).toBeNull();
   });
 });
+
+describe('McpClientService.connectTo', () => {
+  it('sets error state and message when the URL is invalid', async () => {
+    const service = setup('http://localhost:9/mcp');
+    await expectAsync(firstValueFrom(service.connectTo('not a url'))).toBeRejected();
+    expect(service.connectionState()).toBe('error');
+    expect(service.connectionError()).toBeTruthy();
+  });
+
+  it('disconnect resets the connection state', async () => {
+    const service = setup('http://localhost:9/mcp');
+    await expectAsync(firstValueFrom(service.connectTo('not a url'))).toBeRejected();
+    service.disconnect();
+    expect(service.connectionState()).toBe('disconnected');
+  });
+});
