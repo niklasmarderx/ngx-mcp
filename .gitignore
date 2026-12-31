@@ -3,3 +3,8 @@ dist/
 out-tsc/
 .angular/
 *.js.map
+
+# macOS sidecar files (exFAT)
+._*
+.AppleDouble
+.DS_Store
