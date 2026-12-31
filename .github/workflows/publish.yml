@@ -22,7 +22,17 @@ jobs:
       - name: Build library
         run: npm run build
 
+      - name: Check whether this version is already on npm
+        id: check
+        run: |
+          VERSION=$(node -p "require('./projects/ngx-mcp/package.json').version")
+          if npm view "@niklascoding/ngx-mcp@$VERSION" version >/dev/null 2>&1; then
+            echo "Version $VERSION already published, skipping."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Publish @niklascoding/ngx-mcp
+        if: steps.check.outputs.skip != 'true'
         run: npm publish projects/ngx-mcp/dist --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
